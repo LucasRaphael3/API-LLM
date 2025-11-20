@@ -10,8 +10,7 @@ Este projeto utiliza a API do **Google Gemini** para "traduzir" mensagens de err
 ## Como instalar e rodar
 
 ### 1. Clone o repositório
-git clone https://github.com/SEU_USUARIO/nome-do-projeto.git
-cd nome-do-projeto
+git clone cd nome-do-projeto
 
 ### 2. Instale as dependências
 pip install -r requirements.txt
