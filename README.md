@@ -1,13 +1,13 @@
-# 🤖 Tradutor de Erros Técnicos (EL15)
+Tradutor de Erros Técnicos (EL5)
 
 Este projeto utiliza a API do **Google Gemini** para "traduzir" mensagens de erro complexas de programação para uma linguagem simples e didática, utilizando analogias.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 - Python 3
 - Google Generative AI
 - Python Dotenv (para segurança de variáveis)
 
-## 📦 Como instalar e rodar
+## Como instalar e rodar
 
 ### 1. Clone o repositório
 git clone https://github.com/SEU_USUARIO/nome-do-projeto.git
